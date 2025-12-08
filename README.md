@@ -10,7 +10,7 @@ WireGuard создаёт виртуальный сетевой интерфей�
 
 Данная инструкция сфокусирована на **настройке WireGuard VPN в качестве клиента**, то есть для подключения вашего устройства к уже существующему WireGuard VPN-серверу. Она предполагает, что у вас уже есть готовый файл конфигурации (`.conf`) от вашего VPN-провайдера или администратора сервера.
 
-__For the English version of this guide, please refer to [README.en.md](README.en.md)__
+_For the English version of this guide, please refer to [README.en.md](README.en.md)_
 
 -----
 
